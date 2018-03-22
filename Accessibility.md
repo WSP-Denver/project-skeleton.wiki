@@ -6,7 +6,7 @@ Always give alt descriptions to images.
 
 `<img src="/images/logo.svg" alt="Logo for your company">`
 
-The 4 basic layout elements and their proper roles:
+Basic layout elements and their proper roles:
 1. `<header role="banner">`
 1. `<main role="main">`
 1. `<nav role="navigation">`
