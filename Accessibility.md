@@ -13,3 +13,4 @@ Basic layout elements and their proper roles:
 1. `<aside role="complementary">`
 1. `<form role="form">`
 1. `<footer role="contentinfo">`
+1. `<section role="region">`
