@@ -14,4 +14,4 @@ Basic layout elements and their proper roles:
 1. `<form role="form">`
 1. `<footer role="contentinfo">`
 1. `<section role="region">`
-2. Only if the section has an aria-label or aria-labelledby
+1. 1. Only if the section has an aria-label or aria-labelledby
